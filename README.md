@@ -1,5 +1,7 @@
 # Support Lead Bot
 
+README сгенерирован ChatGPT. Код бота написан [albback1](https://github.com/albback1).
+
 The English version is available [here](README_ENG.md).
 
 ## Обзор
